@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Andrés Del Carpio 👋</h1>
 
-<h3 align="center">Desarrollador Web | Analista de Sistemas Informáticos en formación</h3>
+<h3 align="center">Analista en Sistemas de Computación | Desarrollador Web Full Stack en formación</h3>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:f97316,100:facc15&height=190&section=header&text=Full%20Stack%20Developer&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="Banner Full Stack Developer" />
@@ -19,7 +19,7 @@
 
 ## 🧑‍💻 Acerca de mí
 
-Soy estudiante de **Analista de Sistemas Informáticos** y estoy enfocado en el desarrollo de aplicaciones web con lógica real de negocio.
+Soy **Analista en Sistemas de Computación** y estoy enfocado en el desarrollo de aplicaciones web con lógica real de negocio.
 
 Actualmente estoy construyendo **SportStyle**, una tienda ecommerce real desarrollada con **PHP, MySQL, HTML5, CSS3 y JavaScript**, aplicando funcionalidades como catálogo de productos, carrito, favoritos, panel administrativo, stock, talles, pedidos, envíos y pagos.
 
